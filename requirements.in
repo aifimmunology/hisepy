@@ -16,7 +16,7 @@ termcolor==2.3.0
 pathlib==1.0.1
 mock==5.1.0
 tomli-w==1.2.0
-ray==2.56.0
+ray==2.57.0
 astor==0.8.1
 ipython==9.5.0
 google-genai==1.73.1

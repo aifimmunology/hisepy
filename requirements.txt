@@ -21,7 +21,7 @@ attrs==25.4.0
 beautifulsoup4==4.12.3
     # via google
 blinker==1.9.0
-    # via flask 
+    # via flask
 build==1.2.2.post1
     # via pip-tools
 certifi==2024.8.30
@@ -201,7 +201,7 @@ pyyaml==6.0.2
     # via
     #   -r requirements.in
     #   ray
-ray==2.56.0
+ray==2.57.0
     # via -r requirements.in
 referencing==0.37.0
     # via
